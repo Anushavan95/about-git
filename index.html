@@ -24,8 +24,71 @@
       </div>
     </header>
 
-    <main>
-      <h1>Git Lesson 1</h1>
+    <main class="lesson-main">
+      <section class="lesson-hero">
+        <div class="lesson-copy">
+          <span class="lesson-label">Lesson 1</span>
+          <h1>Learn Git from the ground up</h1>
+          <p>
+            Understand the basics of version control, track your changes, and
+            work confidently with Git in just a few simple steps.
+          </p>
+          <div class="lesson-actions">
+            <a class="primary-action" href="#lesson-overview">Start lesson</a>
+            <a class="secondary-action" href="#lesson-overview">View overview</a>
+          </div>
+        </div>
+
+        <div class="terminal-card" aria-label="Git terminal example">
+          <div class="terminal-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="terminal-path">~/project</span> git init</p>
+            <p class="terminal-result">Initialized empty Git repository</p>
+            <p><span class="terminal-path">~/project</span> git add .</p>
+            <p><span class="terminal-path">~/project</span> git commit -m "Start project"</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-overview" id="lesson-overview">
+        <div class="section-heading">
+          <div>
+            <span class="lesson-label">Course overview</span>
+            <h2>What you will learn</h2>
+          </div>
+          <p>Four practical steps to create and manage your first repository.</p>
+        </div>
+
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <span class="card-number">01</span>
+            <h3>Create a repository</h3>
+            <p>Initialize a new project and prepare it for version control.</p>
+          </article>
+
+          <article class="lesson-card">
+            <span class="card-number">02</span>
+            <h3>Track changes</h3>
+            <p>Add files and review exactly what you have changed.</p>
+          </article>
+
+          <article class="lesson-card">
+            <span class="card-number">03</span>
+            <h3>Make commits</h3>
+            <p>Save meaningful snapshots that document your progress.</p>
+          </article>
+
+          <article class="lesson-card">
+            <span class="card-number">04</span>
+            <h3>Explore history</h3>
+            <p>Navigate commits and understand how your project evolved.</p>
+          </article>
+        </div>
+      </section>
     </main>
   </body>
 </html>
