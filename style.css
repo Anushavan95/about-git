@@ -102,7 +102,7 @@ body {
   gap: 64px;
   padding: 56px;
   border-radius: 24px;
-  background: linear-gradient(135deg, #f3f1ff 0%, #ffffff 70%);
+  background: linear-gradient(135deg, #f3f1ff 0%, #af2323 70%);
   border: 1px solid #e9e7ff;
 }
 
@@ -211,7 +211,7 @@ body {
   min-height: 250px;
   padding: 28px 24px;
   color: #edf0f7;
-  font-family: Consolas, "Courier New", monospace;
+  font-family: Consolas, 'Courier New', monospace;
   font-size: 14px;
   line-height: 1.9;
 }
@@ -273,7 +273,9 @@ body {
   border: 1px solid #e7e9f0;
   border-radius: 16px;
   background: #ffffff;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .lesson-card:hover {
