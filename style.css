@@ -88,10 +88,238 @@ body {
   transform: translateY(-1px);
 }
 
-main {
+.lesson-main {
   max-width: 1120px;
   margin: 48px auto;
   padding: 0 32px;
+}
+
+.lesson-hero {
+  min-height: 420px;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 64px;
+  padding: 56px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #f3f1ff 0%, #ffffff 70%);
+  border: 1px solid #e9e7ff;
+}
+
+.lesson-copy {
+  max-width: 540px;
+}
+
+.lesson-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #635bff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.lesson-copy h1 {
+  max-width: 500px;
+  margin: 0 0 18px;
+  color: #172033;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.04;
+  letter-spacing: -2px;
+}
+
+.lesson-copy p {
+  max-width: 500px;
+  margin: 0;
+  color: #697187;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.lesson-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.primary-action,
+.secondary-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.primary-action {
+  color: #ffffff;
+  background: #635bff;
+}
+
+.primary-action:hover {
+  background: #5046db;
+}
+
+.secondary-action {
+  color: #4f46dc;
+  background: #ffffff;
+  border: 1px solid #dcd9ff;
+}
+
+.terminal-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: #171927;
+  box-shadow: 0 24px 50px rgba(27, 29, 54, 0.18);
+  transform: rotate(1deg);
+}
+
+.terminal-bar {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 16px;
+  background: #242637;
+}
+
+.terminal-bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #777a91;
+}
+
+.terminal-bar span:first-child {
+  background: #ff786f;
+}
+
+.terminal-bar span:nth-child(2) {
+  background: #ffc65a;
+}
+
+.terminal-bar span:last-child {
+  background: #55c886;
+}
+
+.terminal-body {
+  min-height: 250px;
+  padding: 28px 24px;
+  color: #edf0f7;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.terminal-body p {
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.terminal-path {
+  color: #8a84ff;
+}
+
+.terminal-result {
+  color: #a6adbd;
+  font-size: 13px;
+}
+
+.lesson-overview {
+  padding: 72px 0 32px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.section-heading .lesson-label {
+  margin-bottom: 8px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 34px;
+  letter-spacing: -1px;
+}
+
+.section-heading > p {
+  max-width: 360px;
+  margin: 0 0 4px;
+  color: #697187;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.lesson-card {
+  min-height: 220px;
+  padding: 24px;
+  border: 1px solid #e7e9f0;
+  border-radius: 16px;
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lesson-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(35, 38, 67, 0.08);
+}
+
+.card-number {
+  display: inline-grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  margin-bottom: 34px;
+  border-radius: 50%;
+  color: #635bff;
+  background: #f1f0ff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.lesson-card h3 {
+  margin: 0 0 10px;
+  color: #172033;
+  font-size: 18px;
+}
+
+.lesson-card p {
+  margin: 0;
+  color: #697187;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .lesson-hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .lesson-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-heading {
+    align-items: start;
+  }
 }
 
 @media (max-width: 640px) {
@@ -109,5 +337,46 @@ main {
 
   .header-button {
     margin-left: auto;
+  }
+
+  .lesson-main {
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+
+  .lesson-hero {
+    min-height: auto;
+    gap: 32px;
+    padding: 34px 24px;
+  }
+
+  .lesson-copy h1 {
+    font-size: 40px;
+  }
+
+  .lesson-actions,
+  .section-heading {
+    flex-direction: column;
+  }
+
+  .primary-action,
+  .secondary-action {
+    width: 100%;
+  }
+
+  .terminal-card {
+    transform: none;
+  }
+
+  .lesson-overview {
+    padding-top: 48px;
+  }
+
+  .section-heading > p {
+    text-align: left;
+  }
+
+  .lesson-grid {
+    grid-template-columns: 1fr;
   }
 }
