@@ -102,7 +102,7 @@ body {
   gap: 64px;
   padding: 56px;
   border-radius: 24px;
-  background: linear-gradient(135deg, #f3f1ff 0%, #af2323 70%);
+  background: linear-gradient(135deg, #534c7a 0%, #caa8a8 70%);
   border: 1px solid #e9e7ff;
 }
 
@@ -313,7 +313,7 @@ body {
   margin-top: 48px;
   padding: 48px 32px 24px;
   border-top: 1px solid #e8eaf0;
-  background: #ffffff;
+  background: #910404;
 }
 
 .footer-container {
